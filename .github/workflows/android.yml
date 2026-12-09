@@ -1,0 +1,71 @@
+name: build-apk
+
+on:
+  push:
+    branches: [main]
+    paths-ignore:
+      - '**.md'
+      - 'src.url'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: apk-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: 拉取源码包
+        run: |
+          URL=$(tr -d '\r\n ' < src.url)
+          echo "src: $URL"
+          curl -sSL --retry 3 --max-time 300 "$URL" -o src.zip
+          file src.zip
+          unzip -o -q src.zip -d .
+          ls -la
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.13'
+
+      - name: 生成中文子集字体
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq fonts-arphic-gbsn00lp python3-fonttools unzip
+          python3 scripts/make_font.py
+          ls -la app/src/main/assets/
+
+      - name: 还原签名
+        run: base64 -d keystore.b64 > keystore.jks
+
+      - name: 构建 Release APK
+        run: |
+          gradle --no-daemon assembleRelease
+          VERSION=$(grep -oP 'versionName\s+"\K[^"]+' app/build.gradle | head -1)
+          CODE=$(grep -oP 'versionCode\s+\K[0-9]+' app/build.gradle | head -1)
+          echo "VERSION=$VERSION" >> $GITHUB_ENV
+          echo "CODE=$CODE" >> $GITHUB_ENV
+          cp app/build/outputs/apk/release/app-release.apk "inkalign-v${VERSION}-arm64.apk"
+          ls -la "inkalign-v${VERSION}-arm64.apk"
+
+      - name: 发布 Release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v${{ env.VERSION }}
+          name: 墨准图纸 v${{ env.VERSION }}
+          body: |
+            versionCode ${{ env.CODE }}，自动构建。
+            含：拍照扫描、方向较正、纠斜、裁到图框、去底色、增强、黑白、锐化、线条加粗、OCR 可搜索 PDF。
+          files: inkalign-v${{ env.VERSION }}-arm64.apk
+          fail_on_unmatched_files: true
