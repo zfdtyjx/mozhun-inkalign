@@ -1,0 +1,22 @@
+{
+ "ver": "2026-12-10.1",
+ "snapRatio": 0.58,
+ "snapMinLvl": 55,
+ "snapMaxSat": 60,
+ "snapExpand": 0.10,
+ "skinSat": 55,
+ "skinMinV": 55,
+ "skinRG": 18,
+ "skinAreaRatio": 0.0015,
+ "skinMinArea": 64,
+ "bdMin": 24,
+ "bdDiv": 10,
+ "lvLo": 4,
+ "lvHi": 86,
+ "lcStrength": 0.10,
+ "lcDiv": 26,
+ "shAmount": 1.15,
+ "shDiv": 800,
+ "warpCap": 3000,
+ "decodeMax": 2800
+}
