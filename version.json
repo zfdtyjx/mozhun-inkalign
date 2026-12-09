@@ -1,9 +1,9 @@
 {
- "versionCode": 7,
- "versionName": "1.5.0",
- "file": "inkalign-v1.5.0-arm64.apk",
- "url": "https://github.com/zfdtyjx/mozhun-inkalign/releases/download/v1.5.0/inkalign-v1.5.0-arm64.apk",
+ "versionCode": 8,
+ "versionName": "1.6.0",
+ "file": "inkalign-v1.6.0-arm64.apk",
+ "url": "https://github.com/zfdtyjx/mozhun-inkalign/releases/download/v1.6.0/inkalign-v1.6.0-arm64.apk",
  "alt": "https://aka.doubaocdn.com/s/bN9G7MbGyK",
- "size": 28188331,
- "notes": "v1.5.0 自动构建"
+ "size": 28204715,
+ "notes": "v1.6.0 自动构建"
 }
