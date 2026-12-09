@@ -1,5 +1,5 @@
 name: build-apk
-# trigger: v1.3.0 四角拖拉透视校正（无 GMS 也能裁正）
+# trigger: v1.4.0 自动找纸边 + 透视拉平 + 自动定向
 
 on:
   push:
@@ -65,6 +65,6 @@ jobs:
           name: 墨准图纸 v${{ env.VERSION }}
           body: |
             versionCode ${{ env.CODE }}，自动构建。
-            v1.3.0：拍照后进四角校正页，手指拖四个角对准纸角，透视拉正、裁到纸边、框外填白；页内可 ↻ 转 90°（按两次=180°）；进页前按文字方向自动定向；增强档改为「压背景→卡色阶→轻对比」，纸推白、不再把脏点放大成斑驳。有无谷歌服务都能用。
+            v1.4.0：拍完自动找纸边、自动透视拉平、纸外填白，再按文字方向自动正过来；不齐才需要点“调整四角”拖四个点。找纸算法纯本地（Java 自写，不靠谷歌服务），无网也能用。
           files: inkalign-v${{ env.VERSION }}-arm64.apk
           fail_on_unmatched_files: true
