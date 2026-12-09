@@ -3,7 +3,7 @@
  "versionName": "2.0.1",
  "file": "inkalign-v2.0.1-arm64.apk",
  "url": "https://github.com/zfdtyjx/mozhun-inkalign/releases/download/v2.0.1/inkalign-v2.0.1-arm64.apk",
- "alt": "https://aka.doubaocdn.com/s/oMdNjPktIt",
+ "alt": "https://aka.doubaocdn.com/s/apUCwjwMQ2",
  "size": 28222711,
- "notes": "v2.0.1 自动构建"
+ "notes": "v2.0.1：安装按钮识别逻辑抽出单独模块并跑通 16 项脱机测试；找纸回归 10 张平均角点误差 0.22%"
 }
