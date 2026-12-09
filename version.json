@@ -1,9 +1,9 @@
 {
- "versionCode": 14,
- "versionName": "2.0.0",
- "file": "inkalign-v2.0.0-arm64.apk",
- "url": "https://github.com/zfdtyjx/mozhun-inkalign/releases/download/v2.0.0/inkalign-v2.0.0-arm64.apk",
+ "versionCode": 15,
+ "versionName": "2.0.1",
+ "file": "inkalign-v2.0.1-arm64.apk",
+ "url": "https://github.com/zfdtyjx/mozhun-inkalign/releases/download/v2.0.1/inkalign-v2.0.1-arm64.apk",
  "alt": "https://aka.doubaocdn.com/s/oMdNjPktIt",
  "size": 28222711,
- "notes": "v2.0.0：新增“免手动安装”（无障碍）——更新时系统安装框自动点掉，不用手点；只认安装器窗口，不管其他应用。打开软件仍会自动检查并后台下载"
+ "notes": "v2.0.1 自动构建"
 }
