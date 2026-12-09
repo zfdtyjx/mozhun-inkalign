@@ -1,9 +1,9 @@
 {
- "versionCode": 13,
- "versionName": "1.9.0",
- "file": "inkalign-v1.9.0-arm64.apk",
- "url": "https://github.com/zfdtyjx/mozhun-inkalign/releases/download/v1.9.0/inkalign-v1.9.0-arm64.apk",
+ "versionCode": 14,
+ "versionName": "2.0.0",
+ "file": "inkalign-v2.0.0-arm64.apk",
+ "url": "https://github.com/zfdtyjx/mozhun-inkalign/releases/download/v2.0.0/inkalign-v2.0.0-arm64.apk",
  "alt": "https://aka.doubaocdn.com/s/1oUEOGcwbX",
- "size": 28221167,
- "notes": "v1.9.0：打开软件自动检查并后台更新（设置里可关）；热更新分两层——参数 hot.json 秒级生效，算法走几十 KB 的 dex 补丁免安装；棉签这类细长物体改为连通块+端点两路合并，密堆漏数明显减少"
+ "size": 28222711,
+ "notes": "v2.0.0 自动构建"
 }
