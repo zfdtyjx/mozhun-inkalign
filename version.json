@@ -1,9 +1,9 @@
 {
- "versionCode": 12,
- "versionName": "1.8.0",
- "file": "inkalign-v1.8.0-arm64.apk",
- "url": "https://github.com/zfdtyjx/mozhun-inkalign/releases/download/v1.8.0/inkalign-v1.8.0-arm64.apk",
- "alt": "https://aka.doubaocdn.com/s/7tMkMiC9aR",
+ "versionCode": 13,
+ "versionName": "1.9.0",
+ "file": "inkalign-v1.9.0-arm64.apk",
+ "url": "https://github.com/zfdtyjx/mozhun-inkalign/releases/download/v1.9.0/inkalign-v1.9.0-arm64.apk",
+ "alt": "https://aka.doubaocdn.com/s/1oUEOGcwbX",
  "size": 28221167,
- "notes": "v1.8.0：点数先定义识别物（通用圆形/白色细长棉签/深色圆件/浅色圆件/按样本），支持框选只数框内、按住拖动连续加点"
+ "notes": "v1.9.0：打开软件自动检查并后台更新（设置里可关）；热更新分两层——参数 hot.json 秒级生效，算法走几十 KB 的 dex 补丁免安装；棉签这类细长物体改为连通块+端点两路合并，密堆漏数明显减少"
 }
