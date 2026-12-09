@@ -1,5 +1,5 @@
 name: build-apk
-# trigger: v1.2.0 文档扫描器
+# trigger: v1.3.0 四角拖拉透视校正（无 GMS 也能裁正）
 
 on:
   push:
@@ -65,6 +65,6 @@ jobs:
           name: 墨准图纸 v${{ env.VERSION }}
           body: |
             versionCode ${{ env.CODE }}，自动构建。
-            含：自动裁边扫描（ML Kit Document Scanner，自动找纸边/透视拉正/智能定向）、普通拍照、方向较正、纠斜、裁框、去底色、增强、黑白、锐化、加粗、OCR 可搜索 PDF。
+            v1.3.0：拍照后进四角校正页，手指拖四个角对准纸角，透视拉正、裁到纸边、框外填白；页内可 ↻ 转 90°（按两次=180°）；进页前按文字方向自动定向；增强档改为「压背景→卡色阶→轻对比」，纸推白、不再把脏点放大成斑驳。有无谷歌服务都能用。
           files: inkalign-v${{ env.VERSION }}-arm64.apk
           fail_on_unmatched_files: true
