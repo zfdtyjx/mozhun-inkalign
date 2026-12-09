@@ -1,9 +1,9 @@
 {
- "versionCode": 11,
- "versionName": "1.7.0",
- "file": "inkalign-v1.7.0-arm64.apk",
- "url": "https://github.com/zfdtyjx/mozhun-inkalign/releases/download/v1.7.0/inkalign-v1.7.0-arm64.apk",
+ "versionCode": 12,
+ "versionName": "1.8.0",
+ "file": "inkalign-v1.8.0-arm64.apk",
+ "url": "https://github.com/zfdtyjx/mozhun-inkalign/releases/download/v1.8.0/inkalign-v1.8.0-arm64.apk",
  "alt": "https://aka.doubaocdn.com/s/jfV6fp1VNV",
- "size": 28204783,
- "notes": "v1.7.0 拍照点数 + 设置页 + 默认最佳效果"
+ "size": 28221167,
+ "notes": "v1.8.0 自动构建"
 }
