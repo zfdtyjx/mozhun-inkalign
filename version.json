@@ -3,7 +3,7 @@
  "versionName": "1.8.0",
  "file": "inkalign-v1.8.0-arm64.apk",
  "url": "https://github.com/zfdtyjx/mozhun-inkalign/releases/download/v1.8.0/inkalign-v1.8.0-arm64.apk",
- "alt": "https://aka.doubaocdn.com/s/jfV6fp1VNV",
+ "alt": "https://aka.doubaocdn.com/s/7tMkMiC9aR",
  "size": 28221167,
- "notes": "v1.8.0 自动构建"
+ "notes": "v1.8.0：点数先定义识别物（通用圆形/白色细长棉签/深色圆件/浅色圆件/按样本），支持框选只数框内、按住拖动连续加点"
 }
