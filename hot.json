@@ -1,5 +1,8 @@
 {
- "ver": "2026-12-10.1",
+ "ver": "2026-12-10.2",
+ "dex": "https://aka.doubaocdn.com/s/EZ9meYxS5z",
+ "dexVer": "1.0",
+ "dexSize": 1732,
  "snapRatio": 0.58,
  "snapMinLvl": 55,
  "snapMaxSat": 60,
