@@ -6,6 +6,7 @@ on:
     branches: [main]
     paths-ignore:
       - '**.md'
+      - '**.url'
   workflow_dispatch:
 
 permissions:
@@ -65,7 +66,7 @@ jobs:
           name: 墨准图纸 v${{ env.VERSION }}
           body: |
             versionCode ${{ env.CODE }}，自动构建。
-            v1.5.0：软件内自动更新改为主读仓库 version.json（不受 GitHub API 限流），带下载进度条，下完直接调起系统安装；装不上会引导去开启安装权限。无需再来聊天里手动下载。
+            v1.6.2：云端调参（hot.json）+ 算法热补丁（enh.dex）+ 纸边/去手/增强参数化，改效果不用装包。
           files: inkalign-v${{ env.VERSION }}-arm64.apk
           fail_on_unmatched_files: true
 
