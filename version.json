@@ -1,9 +1,9 @@
 {
- "versionCode": 16,
- "versionName": "2.1.0",
- "file": "inkalign-v2.1.0-arm64.apk",
- "url": "https://github.com/zfdtyjx/mozhun-inkalign/releases/download/v2.1.0/inkalign-v2.1.0-arm64.apk",
+ "versionCode": 17,
+ "versionName": "2.1.1",
+ "file": "inkalign-v2.1.1-arm64.apk",
+ "url": "https://github.com/zfdtyjx/mozhun-inkalign/releases/download/v2.1.1/inkalign-v2.1.1-arm64.apk",
  "alt": "https://aka.doubaocdn.com/s/VIAkI995q0",
  "size": 28222711,
- "notes": "v2.1.0：增强引擎v2（闭运算估背景+分位拉伸+纸面推白，实测SSIM 0.95 vs 旧0.70）；黑白模式去麻点；参数可云端调不用重装"
+ "notes": "v2.1.1 自动构建"
 }
