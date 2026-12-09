@@ -1,0 +1,9 @@
+{
+ "versionCode": 7,
+ "versionName": "1.5.0",
+ "file": "inkalign-v1.5.0-arm64.apk",
+ "url": "https://github.com/zfdtyjx/mozhun-inkalign/releases/download/v1.5.0/inkalign-v1.5.0-arm64.apk",
+ "alt": "https://aka.doubaocdn.com/s/bN9G7MbGyK",
+ "size": 28188331,
+ "notes": "v1.5.0: 软件内自动更新改为读 version.json，不再受 GitHub API 限流；下载带进度条，下完直接调起安装，并引导开启安装权限。"
+}
