@@ -1,5 +1,5 @@
 name: build-apk
-# trigger: v1.4.0 自动找纸边 + 透视拉平 + 自动定向
+# trigger: v1.5.0 软件内自动更新（version.json）
 
 on:
   push:
@@ -65,6 +65,31 @@ jobs:
           name: 墨准图纸 v${{ env.VERSION }}
           body: |
             versionCode ${{ env.CODE }}，自动构建。
-            v1.4.0：拍完自动找纸边、自动透视拉平、纸外填白，再按文字方向自动正过来；不齐才需要点“调整四角”拖四个点。找纸算法纯本地（Java 自写，不靠谷歌服务），无网也能用。
+            v1.5.0：软件内自动更新改为主读仓库 version.json（不受 GitHub API 限流），带下载进度条，下完直接调起系统安装；装不上会引导去开启安装权限。无需再来聊天里手动下载。
           files: inkalign-v${{ env.VERSION }}-arm64.apk
           fail_on_unmatched_files: true
+
+      - name: 刷新 version.json（App 内更新入口）
+        run: |
+          ALT=""
+          [ -f alt.url ] && ALT=$(tr -d '\r\n ' < alt.url)
+          export ALT
+          python3 - <<'PY'
+          import json, os
+          v = os.environ['VERSION']; c = int(os.environ['CODE'])
+          data = {
+            "versionCode": c,
+            "versionName": v,
+            "file": f"inkalign-v{v}-arm64.apk",
+            "url": f"https://github.com/zfdtyjx/mozhun-inkalign/releases/download/v{v}/inkalign-v{v}-arm64.apk",
+            "alt": os.environ.get('ALT', ''),
+            "size": os.path.getsize(f"inkalign-v{v}-arm64.apk"),
+            "notes": f"v{v} 自动构建",
+          }
+          json.dump(data, open('version.json', 'w'), ensure_ascii=False, indent=1)
+          PY
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add version.json
+          git commit -m "chore: version.json v$VERSION [skip ci]" || echo "no change"
+          git push
