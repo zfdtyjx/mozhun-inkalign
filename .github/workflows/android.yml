@@ -1,11 +1,11 @@
 name: build-apk
+# trigger: v1.2.0 文档扫描器
 
 on:
   push:
     branches: [main]
     paths-ignore:
       - '**.md'
-      - 'src.url'
   workflow_dispatch:
 
 permissions:
@@ -28,7 +28,7 @@ jobs:
           curl -sSL --retry 3 --max-time 300 "$URL" -o src.zip
           file src.zip
           unzip -o -q src.zip -d .
-          ls -la
+          grep -n "versionName" app/build.gradle
 
       - uses: actions/setup-java@v4
         with:
@@ -44,7 +44,6 @@ jobs:
           sudo apt-get update -qq
           sudo apt-get install -y -qq fonts-arphic-gbsn00lp python3-fonttools unzip
           python3 scripts/make_font.py
-          ls -la app/src/main/assets/
 
       - name: 还原签名
         run: base64 -d keystore.b64 > keystore.jks
@@ -66,6 +65,6 @@ jobs:
           name: 墨准图纸 v${{ env.VERSION }}
           body: |
             versionCode ${{ env.CODE }}，自动构建。
-            含：拍照扫描、方向较正、纠斜、裁到图框、去底色、增强、黑白、锐化、线条加粗、OCR 可搜索 PDF。
+            含：自动裁边扫描（ML Kit Document Scanner，自动找纸边/透视拉正/智能定向）、普通拍照、方向较正、纠斜、裁框、去底色、增强、黑白、锐化、加粗、OCR 可搜索 PDF。
           files: inkalign-v${{ env.VERSION }}-arm64.apk
           fail_on_unmatched_files: true
