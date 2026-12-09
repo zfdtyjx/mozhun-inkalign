@@ -3,7 +3,7 @@
  "versionName": "2.1.1",
  "file": "inkalign-v2.1.1-arm64.apk",
  "url": "https://github.com/zfdtyjx/mozhun-inkalign/releases/download/v2.1.1/inkalign-v2.1.1-arm64.apk",
- "alt": "https://aka.doubaocdn.com/s/VIAkI995q0",
+ "alt": "https://aka.doubaocdn.com/s/cciYbnbzeE",
  "size": 28222711,
- "notes": "v2.1.1 自动构建"
+ "notes": "v2.1.1：更新流程去掉被系统禁用的无障碍提示；无障碍不可用时，更新只需在系统安装框点一次安装；沿用 2.1.0 增强引擎 v2（SSIM 0.95）"
 }
