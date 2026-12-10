@@ -1,9 +1,9 @@
 {
- "versionCode": 18,
- "versionName": "2.1.2",
- "file": "inkalign-v2.1.2-arm64.apk",
- "url": "https://github.com/zfdtyjx/mozhun-inkalign/releases/download/v2.1.2/inkalign-v2.1.2-arm64.apk",
+ "versionCode": 19,
+ "versionName": "2.1.3",
+ "file": "inkalign-v2.1.3-arm64.apk",
+ "url": "https://github.com/zfdtyjx/mozhun-inkalign/releases/download/v2.1.3/inkalign-v2.1.3-arm64.apk",
  "alt": "https://aka.doubaocdn.com/s/Ytb7sI41u8",
- "size": 28222707,
- "notes": "v2.1.2：收紧纸边外扩、背景漏进连通域时改内缩框；自动定向降低 OCR 评分门槛并补行列投影兜底，日志记录四向评分与 OCR 成功次数"
+ "size": 28222767,
+ "notes": "v2.1.3 自动构建"
 }
