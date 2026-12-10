@@ -3,7 +3,7 @@
  "versionName": "2.1.7",
  "file": "inkalign-v2.1.7-arm64.apk",
  "url": "https://github.com/zfdtyjx/mozhun-inkalign/releases/download/v2.1.7/inkalign-v2.1.7-arm64.apk",
- "alt": "https://aka.doubaocdn.com/s/7ljd4kc4EH",
+ "alt": "https://aka.doubaocdn.com/s/KdypGNaLCP",
  "size": 28239179,
- "notes": "v2.1.7 自动构建"
+ "notes": "v2.1.7：人员点数改为按橙/红/黄安全帽、工装等高饱和暖色小色块检测，不再把灰混凝土、绿网、蓝架体误判成人；反色可切回深色近圆头部。其余点数与扫描链路无回归"
 }
