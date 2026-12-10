@@ -3,7 +3,7 @@
  "versionName": "2.1.4",
  "file": "inkalign-v2.1.4-arm64.apk",
  "url": "https://github.com/zfdtyjx/mozhun-inkalign/releases/download/v2.1.4/inkalign-v2.1.4-arm64.apk",
- "alt": "https://aka.doubaocdn.com/s/3z8uac85mH",
+ "alt": "https://aka.doubaocdn.com/s/wVQ5272M7M",
  "size": 28222795,
- "notes": "v2.1.4 自动构建"
+ "notes": "v2.1.4：拍照/导入先存草稿，拍完批量处理；列表点条目可回单张调四角；导出前选 PDF / 图片 JPG / 两者；成品存软件输出目录并可拷到系统下载/墨准输出；草稿重启保留"
 }
