@@ -1,9 +1,9 @@
 {
- "versionCode": 22,
- "versionName": "2.1.6",
- "file": "inkalign-v2.1.6-arm64.apk",
- "url": "https://github.com/zfdtyjx/mozhun-inkalign/releases/download/v2.1.6/inkalign-v2.1.6-arm64.apk",
+ "versionCode": 23,
+ "versionName": "2.1.7",
+ "file": "inkalign-v2.1.7-arm64.apk",
+ "url": "https://github.com/zfdtyjx/mozhun-inkalign/releases/download/v2.1.7/inkalign-v2.1.7-arm64.apk",
  "alt": "https://aka.doubaocdn.com/s/7ljd4kc4EH",
- "size": 28222795,
- "notes": "v2.1.6：点数识别物新增「人员（人头）」预设，按近圆实心头部连通块计数；深/浅反色可切换头比背景深或浅；其余点数预设参数不变，无回归"
+ "size": 28239179,
+ "notes": "v2.1.7 自动构建"
 }
