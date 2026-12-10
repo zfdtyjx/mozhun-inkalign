@@ -1,9 +1,9 @@
 {
- "versionCode": 24,
- "versionName": "2.2.0",
- "file": "inkalign-v2.2.0-arm64.apk",
- "url": "https://github.com/zfdtyjx/mozhun-inkalign/releases/download/v2.2.0/inkalign-v2.2.0-arm64.apk",
+ "versionCode": 25,
+ "versionName": "2.3.0",
+ "file": "inkalign-v2.3.0-arm64.apk",
+ "url": "https://github.com/zfdtyjx/mozhun-inkalign/releases/download/v2.3.0/inkalign-v2.3.0-arm64.apk",
  "alt": "https://aka.doubaocdn.com/s/017kALLfpS",
- "size": 28239203,
- "notes": "v2.2.0：新增「试卷还原」——把写过的卷子擦成干净空白卷，蓝笔/红笔批改/黑笔作答自动清除，印刷正文与表格线保留；擦多了可用“手擦·补回”刷回原笔迹，支持调强度、撤销、导出图片或 PDF。其余扫描/裁切/连拍/点数链路无回归"
+ "size": 28239251,
+ "notes": "v2.3.0 自动构建"
 }
