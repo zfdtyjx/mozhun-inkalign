@@ -3,7 +3,7 @@
  "versionName": "2.1.5",
  "file": "inkalign-v2.1.5-arm64.apk",
  "url": "https://github.com/zfdtyjx/mozhun-inkalign/releases/download/v2.1.5/inkalign-v2.1.5-arm64.apk",
- "alt": "https://aka.doubaocdn.com/s/wVQ5272M7M",
+ "alt": "https://aka.doubaocdn.com/s/VSrvO99qZP",
  "size": 28222795,
- "notes": "v2.1.5 自动构建"
+ "notes": "v2.1.5：软件内可建命名文件夹归类文档；顶部标签切换全部/各文件夹；条目长按可移动到文件夹；文件夹可重命名/删除（内容归入未归类）；处理只导出当前所在文件夹；文件夹与归属重启保留"
 }
