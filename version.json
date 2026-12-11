@@ -1,9 +1,9 @@
 {
- "versionCode": 26,
- "versionName": "2.3.1",
- "file": "inkalign-v2.3.1-arm64.apk",
- "url": "https://github.com/zfdtyjx/mozhun-inkalign/releases/download/v2.3.1/inkalign-v2.3.1-arm64.apk",
+ "versionCode": 27,
+ "versionName": "2.3.2",
+ "file": "inkalign-v2.3.2-arm64.apk",
+ "url": "https://github.com/zfdtyjx/mozhun-inkalign/releases/download/v2.3.2/inkalign-v2.3.2-arm64.apk",
  "alt": "https://aka.doubaocdn.com/s/iL53WCLhPA",
- "size": 28255659,
- "notes": "v2.3.1：主界面按扫描 App 重做——深色顶栏+四宫格动作+列表独立滚动+底部常驻开始处理；列表改圆角卡片+缩略图缓存+Ripple，长按单页可校正/旋转/调序/换文件夹/删除；结果改弹窗（打开/分享/看文字/对比）；日志改弹窗可复制；页面切换淡入；边到边铺满状态栏"
+ "size": 28255655,
+ "notes": "v2.3.2 自动构建"
 }
