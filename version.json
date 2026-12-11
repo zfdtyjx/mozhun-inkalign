@@ -3,7 +3,15 @@
  "versionName": "2.6.0",
  "file": "inkalign-v2.6.0-arm64.apk",
  "url": "https://github.com/zfdtyjx/mozhun-inkalign/releases/download/v2.6.0/inkalign-v2.6.0-arm64.apk",
- "alt": "https://aka.doubaocdn.com/s/UmrVutYDBq",
+ "alt": "https://aka.doubaocdn.com/s/9HzVtCJJoW",
  "size": 22121575,
- "notes": "v2.6.0 自动构建"
+ "notes": "v2.6.0：擦除修补（抹污渍）、成品库（已导出PDF合并/分享/改名/删除）、证件模式（正反面一张A4）、手写签名盖章",
+ "patch": {
+  "from": 31,
+  "fromName": "2.5.0",
+  "url": "https://aka.doubaocdn.com/s/z4HEVcnIxB",
+  "alt": "https://aka.doubaocdn.com/s/z4HEVcnIxB",
+  "size": 4670747,
+  "sha256": "654dfe91e31ae5181cc7a18d24fc3ba9af8103125094c2e3a821992fe8d22bb1"
+ }
 }
