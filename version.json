@@ -3,7 +3,15 @@
  "versionName": "2.7.0",
  "file": "inkalign-v2.7.0-arm64.apk",
  "url": "https://github.com/zfdtyjx/mozhun-inkalign/releases/download/v2.7.0/inkalign-v2.7.0-arm64.apk",
- "alt": "https://aka.doubaocdn.com/s/UmrVutYDBq",
+ "alt": "https://aka.doubaocdn.com/s/lO2epeqXXn",
  "size": 22121571,
- "notes": "v2.7.0 自动构建"
+ "notes": "v2.7.0：证件模式换新找边（深色卡/蓝底卡/小卡都能认）+ 固定 85.6:54 拉平去白边 + 认不出可手动校四角；成品库合并改混合内存，80 个 PDF 峰值从 238MB 降到 106MB；签名盖章位置抽成可测工具，擦除涂抹复用一个 Canvas 更顺",
+ "patch": {
+  "from": 32,
+  "fromName": "2.6.0",
+  "url": "https://aka.doubaocdn.com/s/TgSc2NFwqg",
+  "alt": "https://aka.doubaocdn.com/s/TgSc2NFwqg",
+  "size": 4654395,
+  "sha256": "cdef12bf07d6bcb598bafa6eac92afb8ad16cc015acb36a72ddd42bdb34109f7"
+ }
 }
