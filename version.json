@@ -3,7 +3,15 @@
  "versionName": "2.5.0",
  "file": "inkalign-v2.5.0-arm64.apk",
  "url": "https://github.com/zfdtyjx/mozhun-inkalign/releases/download/v2.5.0/inkalign-v2.5.0-arm64.apk",
- "alt": "https://aka.doubaocdn.com/s/UmrVutYDBq",
+ "alt": "https://aka.doubaocdn.com/s/g6l72cikSP",
  "size": 22105083,
- "notes": "v2.5.0 自动构建"
+ "notes": "v2.5.0：全屏看大图（双指缩放+滑动翻页）、每页单独选效果、多选合并成一个PDF、导出水印、打开校正不再卡",
+ "patch": {
+  "from": 30,
+  "fromName": "2.4.0",
+  "url": "https://aka.doubaocdn.com/s/7bpZI8FPYb",
+  "alt": "https://aka.doubaocdn.com/s/7bpZI8FPYb",
+  "size": 5156367,
+  "sha256": "ae1b5cf8e8960ea8ccc2fcb163019bc00dc043cf0efbcdb144b1809c42e75ebf"
+ }
 }
