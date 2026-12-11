@@ -3,7 +3,7 @@
  "versionName": "2.3.2",
  "file": "inkalign-v2.3.2-arm64.apk",
  "url": "https://github.com/zfdtyjx/mozhun-inkalign/releases/download/v2.3.2/inkalign-v2.3.2-arm64.apk",
- "alt": "https://aka.doubaocdn.com/s/iL53WCLhPA",
+ "alt": "https://aka.doubaocdn.com/s/wFqlaQ7AUk",
  "size": 28255655,
- "notes": "v2.3.2 自动构建"
+ "notes": "v2.3.2：点数页“识别物”改成点一下列表直选，人员（安全帽/工装）不用再连点五次；人员模式带专用提示，人小/扎堆点“多找点”。主界面沿用 2.3.1 的扫描 App 布局：深色顶栏+四宫格+列表独立滚动+底部常驻开始处理，结果弹窗（打开/分享/看文字/对比），日志弹窗可复制"
 }
