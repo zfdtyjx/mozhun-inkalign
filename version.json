@@ -1,9 +1,9 @@
 {
- "versionCode": 25,
- "versionName": "2.3.0",
- "file": "inkalign-v2.3.0-arm64.apk",
- "url": "https://github.com/zfdtyjx/mozhun-inkalign/releases/download/v2.3.0/inkalign-v2.3.0-arm64.apk",
+ "versionCode": 26,
+ "versionName": "2.3.1",
+ "file": "inkalign-v2.3.1-arm64.apk",
+ "url": "https://github.com/zfdtyjx/mozhun-inkalign/releases/download/v2.3.1/inkalign-v2.3.1-arm64.apk",
  "alt": "https://aka.doubaocdn.com/s/Que7VPr1wi",
- "size": 28239251,
- "notes": "v2.3.0：补上此前缺的几块——列表带缩略图；每页可长按旋转90°/上移下移/删除/重新校正/移文件夹；成品可自己起名；处理完能“看文字”复制或存 txt（可搜索层的同源文字）；新增长图导出（多页拼一张）；试卷还原结果存进“下载/墨准输出”并支持再拍一张。扫描、裁切、点数、去手写算法未改动，回归全部通过"
+ "size": 28255659,
+ "notes": "v2.3.1 自动构建"
 }
