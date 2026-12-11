@@ -3,7 +3,7 @@
  "versionName": "2.3.4",
  "file": "inkalign-v2.3.4-arm64.apk",
  "url": "https://github.com/zfdtyjx/mozhun-inkalign/releases/download/v2.3.4/inkalign-v2.3.4-arm64.apk",
- "alt": "https://aka.doubaocdn.com/s/nybzB7bX4P",
+ "alt": "https://aka.doubaocdn.com/s/UmrVutYDBq",
  "size": 22088329,
- "notes": "v2.3.4 自动构建"
+ "notes": "v2.3.4：修遗留问题——① 导入加密 PDF 不再只弹“打不开”，会明确提示“这个 PDF 有密码，先在电脑上去掉密码再导入”，并写日志；② PDF 超过 300 页只导前 300 页并提示，避免占满存储；③ 新增离线 PDF 验证环境（安卓图形类替身），多页+文字层、加密口令解包都已跑通，证明剥掉 BouncyCastle 后普通 PDF 与可搜索 PDF 不受影响"
 }
