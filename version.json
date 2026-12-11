@@ -1,9 +1,9 @@
 {
- "versionCode": 28,
- "versionName": "2.3.3",
- "file": "inkalign-v2.3.3-arm64.apk",
- "url": "https://github.com/zfdtyjx/mozhun-inkalign/releases/download/v2.3.3/inkalign-v2.3.3-arm64.apk",
+ "versionCode": 29,
+ "versionName": "2.3.4",
+ "file": "inkalign-v2.3.4-arm64.apk",
+ "url": "https://github.com/zfdtyjx/mozhun-inkalign/releases/download/v2.3.4/inkalign-v2.3.4-arm64.apk",
  "alt": "https://aka.doubaocdn.com/s/nybzB7bX4P",
  "size": 22088329,
- "notes": "v2.3.3 瘦身：剥掉 pdfbox 带入的 BouncyCastle 后量子算法包（约 8.2MB，只用图片页和文字层，不碰证书签名），安装包 28.26MB→22.09MB；离线回归全绿：找纸 0.21%/0.52%、滑窗 237608 点 0 错、安装框 16/16、人头 12/12、航拍 86 点、试卷掩膜 0.82–0.86%。注意：加密/带签名的 PDF 暂不支持，导入普通 PDF 不受影响"
+ "notes": "v2.3.4 自动构建"
 }
