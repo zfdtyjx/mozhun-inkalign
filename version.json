@@ -3,7 +3,15 @@
  "versionName": "2.4.0",
  "file": "inkalign-v2.4.0-arm64.apk",
  "url": "https://github.com/zfdtyjx/mozhun-inkalign/releases/download/v2.4.0/inkalign-v2.4.0-arm64.apk",
- "alt": "https://aka.doubaocdn.com/s/UmrVutYDBq",
+ "alt": "https://aka.doubaocdn.com/s/23Aapeq7sU",
  "size": 22088333,
- "notes": "v2.4.0 自动构建"
+ "notes": "v2.4.0 增量更新：只下改动部分（约4.6MB，全量22MB），失败自动退回全量；修复后台自动更新与下载版本号校验失效",
+ "patch": {
+  "from": 29,
+  "fromName": "2.3.4",
+  "url": "https://aka.doubaocdn.com/s/oVnBylM8kc",
+  "alt": "https://aka.doubaocdn.com/s/oVnBylM8kc",
+  "size": 4618067,
+  "sha256": "74e7fcb13a365d725a6b0ffa21eb3912bcf705326a7ac353154b19f7739059d8"
+ }
 }
