@@ -3,7 +3,15 @@
  "versionName": "2.8.0",
  "file": "inkalign-v2.8.0-arm64.apk",
  "url": "https://github.com/zfdtyjx/mozhun-inkalign/releases/download/v2.8.0/inkalign-v2.8.0-arm64.apk",
- "alt": "https://aka.doubaocdn.com/s/UmrVutYDBq",
+ "alt": "https://aka.doubaocdn.com/s/7bRzRdOWo9",
  "size": 22121575,
- "notes": "v2.8.0 自动构建"
+ "notes": "v2.8.0：修「导入已有图片/文件」输出四个问题——①相册照片带 EXIF 方向被忽略，导入后横躺（现在导入即按 EXIF 转正，证件模式/点数也同步修）②纠斜旋转后四角透明，转灰度成黑三角（现在垫白底）③选「原样」也输出灰度、彩色丢失（现在原样保留彩色）④3000/6000px 这类图被一刀砍半变糊（现在解码档位更合理）",
+ "patch": {
+  "from": 33,
+  "fromName": "2.7.0",
+  "url": "https://aka.doubaocdn.com/s/BmFzZdoSEP",
+  "alt": "https://aka.doubaocdn.com/s/BmFzZdoSEP",
+  "size": 4653393,
+  "sha256": "a2d70dd6f7d37e119bec32f41e422868c4df58dc989794e23ae2d148a74fb185"
+ }
 }
