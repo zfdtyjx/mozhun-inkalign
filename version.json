@@ -3,7 +3,15 @@
  "versionName": "2.8.2",
  "file": "inkalign-v2.8.2-arm64.apk",
  "url": "https://github.com/zfdtyjx/mozhun-inkalign/releases/download/v2.8.2/inkalign-v2.8.2-arm64.apk",
- "alt": "https://aka.doubaocdn.com/s/UmrVutYDBq",
+ "alt": "https://aka.doubaocdn.com/s/9O1RNRtoEM",
  "size": 22121575,
- "notes": "v2.8.2 自动构建"
+ "notes": "v2.8.2：全面排查后的加固——①处理完刷新列表改回主线程（修 CalledFromWrongThreadException）②裁框范围等于整幅时不再把位图自己回收（修 Can't call getPixels() on a recycled bitmap）③手调四角页小图处理完不再误回收正在用的图（修 902px 以下小图的手动校正/自动裁边报错）④相册导入补全 EXIF 镜像方向（2/4/5/7），翻拍/前置镜像照片不再反着显示 ⑤连续导入多张后立即释放解码大图，省内存 ⑥自动裁边未完成前先拦住“转向”避免抢图",
+ "patch": {
+  "from": 35,
+  "fromName": "2.8.1",
+  "url": "https://aka.doubaocdn.com/s/OD1EdGZhHt",
+  "alt": "https://aka.doubaocdn.com/s/OD1EdGZhHt",
+  "size": 4627793,
+  "sha256": "1755f6032ef973e1f793d116337ff159278da195723d2c04f4cb456fbb5617e4"
+ }
 }
